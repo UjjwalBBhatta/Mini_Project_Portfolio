@@ -1,0 +1,14 @@
+{
+    "default": [
+        "study",
+        "exercise",
+        "meditate",
+        "code"
+    ],
+    "custom": [
+        "drinkwater"
+    ],
+    "tracking": [
+        "code"
+    ]
+}
